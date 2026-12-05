@@ -3,8 +3,8 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89702 | 8847 | 2026-11-28 07:49:36 |
-| [echo](https://github.com/labstack/echo) | 32899 | 2878 | 2026-11-20 18:11:23 |
+| [gin](https://github.com/gin-gonic/gin) | 89701 | 8847 | 2026-11-28 07:49:36 |
+| [echo](https://github.com/labstack/echo) | 32901 | 2878 | 2026-11-20 18:11:23 |
 | [kit](https://github.com/go-kit/kit) | 27395 | 2432 | 2024-03-13 13:42:15 |
 | [iris](https://github.com/kataras/iris) | 25545 | 2427 | 2026-11-13 17:07:01 |
 | [revel](https://github.com/revel/revel) | 13207 | 1348 | 2022-04-12 20:53:30 |
@@ -14,13 +14,13 @@
 ## ORM Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gorm](https://github.com/jinzhu/gorm) | 655 | 194 | 2021-11-20 01:15:37 |
+| [gorm](https://github.com/jinzhu/gorm) | 654 | 194 | 2021-11-20 01:15:37 |
 
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [ginkgo](https://github.com/onsi/ginkgo) | 9088 | 712 | 2026-12-03 15:50:13 |
-| [goconvey](https://github.com/smartystreets/goconvey) | 8395 | 557 | 2024-03-06 06:24:57 |
+| [ginkgo](https://github.com/onsi/ginkgo) | 9089 | 712 | 2026-12-03 15:50:13 |
+| [goconvey](https://github.com/smartystreets/goconvey) | 8394 | 557 | 2024-03-06 06:24:57 |
 | [goblin](https://github.com/franela/goblin) | 884 | 75 | 2021-10-03 14:34:22 |
 
 ## IoT Framework
@@ -28,4 +28,4 @@
 | ------------ | ----- | ----- | ----------- |
 | [gobot](https://github.com/hybridgroup/gobot) | 9502 | 1060 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-05T00:00:21*
+*Update Date: 2026-12-05T04:00:21*
