@@ -3,12 +3,12 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89776 | 8859 | 2026-11-28 07:49:36 |
-| [echo](https://github.com/labstack/echo) | 32960 | 2811 | 2026-11-20 18:11:23 |
+| [gin](https://github.com/gin-gonic/gin) | 89781 | 8859 | 2026-11-28 07:49:36 |
+| [echo](https://github.com/labstack/echo) | 32960 | 2806 | 2026-11-20 18:11:23 |
 | [kit](https://github.com/go-kit/kit) | 27392 | 2431 | 2024-03-13 13:42:15 |
 | [iris](https://github.com/kataras/iris) | 25545 | 2427 | 2026-11-13 17:07:01 |
 | [revel](https://github.com/revel/revel) | 13206 | 1348 | 2022-04-12 20:53:30 |
-| [martini](https://github.com/go-martini/martini) | 11593 | 1084 | 2017-01-21 21:58:54 |
+| [martini](https://github.com/go-martini/martini) | 11594 | 1084 | 2017-01-21 21:58:54 |
 | [beego](https://github.com/astaxie/beego) | 742 | 177 | 2020-12-13 11:36:23 |
 
 ## ORM Framework
@@ -28,4 +28,4 @@
 | ------------ | ----- | ----- | ----------- |
 | [gobot](https://github.com/hybridgroup/gobot) | 9503 | 1059 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-09T08:00:21*
+*Update Date: 2026-12-09T12:00:21*
