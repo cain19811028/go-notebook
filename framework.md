@@ -3,11 +3,11 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89770 | 8858 | 2026-11-28 07:49:36 |
-| [echo](https://github.com/labstack/echo) | 32957 | 2811 | 2026-11-20 18:11:23 |
+| [gin](https://github.com/gin-gonic/gin) | 89774 | 8859 | 2026-11-28 07:49:36 |
+| [echo](https://github.com/labstack/echo) | 32959 | 2811 | 2026-11-20 18:11:23 |
 | [kit](https://github.com/go-kit/kit) | 27392 | 2431 | 2024-03-13 13:42:15 |
-| [iris](https://github.com/kataras/iris) | 25546 | 2427 | 2026-11-13 17:07:01 |
-| [revel](https://github.com/revel/revel) | 13205 | 1348 | 2022-04-12 20:53:30 |
+| [iris](https://github.com/kataras/iris) | 25545 | 2427 | 2026-11-13 17:07:01 |
+| [revel](https://github.com/revel/revel) | 13206 | 1348 | 2022-04-12 20:53:30 |
 | [martini](https://github.com/go-martini/martini) | 11593 | 1084 | 2017-01-21 21:58:54 |
 | [beego](https://github.com/astaxie/beego) | 742 | 177 | 2020-12-13 11:36:23 |
 
@@ -28,4 +28,4 @@
 | ------------ | ----- | ----- | ----------- |
 | [gobot](https://github.com/hybridgroup/gobot) | 9503 | 1059 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-09T00:00:21*
+*Update Date: 2026-12-09T04:00:21*
