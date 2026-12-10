@@ -3,8 +3,8 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89769 | 8855 | 2026-11-28 07:49:36 |
-| [echo](https://github.com/labstack/echo) | 32960 | 2808 | 2026-11-20 18:11:23 |
+| [gin](https://github.com/gin-gonic/gin) | 89771 | 8856 | 2026-11-28 07:49:36 |
+| [echo](https://github.com/labstack/echo) | 32961 | 2808 | 2026-11-20 18:11:23 |
 | [kit](https://github.com/go-kit/kit) | 27392 | 2431 | 2024-03-13 13:42:15 |
 | [iris](https://github.com/kataras/iris) | 25545 | 2427 | 2026-11-13 17:07:01 |
 | [revel](https://github.com/revel/revel) | 13206 | 1348 | 2022-04-12 20:53:30 |
@@ -20,7 +20,7 @@
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
 | [ginkgo](https://github.com/onsi/ginkgo) | 9092 | 712 | 2026-12-08 14:37:39 |
-| [goconvey](https://github.com/smartystreets/goconvey) | 8393 | 556 | 2024-03-06 06:24:57 |
+| [goconvey](https://github.com/smartystreets/goconvey) | 8392 | 556 | 2024-03-06 06:24:57 |
 | [goblin](https://github.com/franela/goblin) | 884 | 75 | 2021-10-03 14:34:22 |
 
 ## IoT Framework
@@ -28,4 +28,4 @@
 | ------------ | ----- | ----- | ----------- |
 | [gobot](https://github.com/hybridgroup/gobot) | 9506 | 1059 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-10T04:00:21*
+*Update Date: 2026-12-10T08:00:21*
