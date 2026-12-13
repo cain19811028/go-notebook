@@ -3,11 +3,11 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89773 | 8857 | 2026-12-13 06:26:24 |
-| [echo](https://github.com/labstack/echo) | 32975 | 2749 | 2026-12-12 02:53:55 |
+| [gin](https://github.com/gin-gonic/gin) | 89772 | 8857 | 2026-12-13 06:26:24 |
+| [echo](https://github.com/labstack/echo) | 32976 | 2750 | 2026-12-12 02:53:55 |
 | [kit](https://github.com/go-kit/kit) | 27388 | 2431 | 2024-03-13 13:42:15 |
-| [iris](https://github.com/kataras/iris) | 25546 | 2425 | 2026-11-13 17:07:01 |
-| [revel](https://github.com/revel/revel) | 13204 | 1346 | 2022-04-12 20:53:30 |
+| [iris](https://github.com/kataras/iris) | 25545 | 2425 | 2026-11-13 17:07:01 |
+| [revel](https://github.com/revel/revel) | 13203 | 1346 | 2022-04-12 20:53:30 |
 | [martini](https://github.com/go-martini/martini) | 11593 | 1084 | 2017-01-21 21:58:54 |
 | [beego](https://github.com/astaxie/beego) | 742 | 177 | 2020-12-13 11:36:23 |
 
@@ -26,6 +26,6 @@
 ## IoT Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gobot](https://github.com/hybridgroup/gobot) | 9508 | 1059 | 2025-10-18 17:21:03 |
+| [gobot](https://github.com/hybridgroup/gobot) | 9507 | 1059 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-13T16:00:21*
+*Update Date: 2026-12-13T20:00:20*
