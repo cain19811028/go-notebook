@@ -4,7 +4,7 @@
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
 | [gin](https://github.com/gin-gonic/gin) | 89762 | 8863 | 2026-12-19 04:18:28 |
-| [echo](https://github.com/labstack/echo) | 32925 | 2541 | 2026-12-18 13:11:27 |
+| [echo](https://github.com/labstack/echo) | 32925 | 2544 | 2026-12-18 13:11:27 |
 | [kit](https://github.com/go-kit/kit) | 27384 | 2428 | 2024-03-13 13:42:15 |
 | [iris](https://github.com/kataras/iris) | 25544 | 2423 | 2026-12-19 09:57:20 |
 | [revel](https://github.com/revel/revel) | 13204 | 1345 | 2022-04-12 20:53:30 |
@@ -26,6 +26,6 @@
 ## IoT Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gobot](https://github.com/hybridgroup/gobot) | 9509 | 1058 | 2025-10-18 17:21:03 |
+| [gobot](https://github.com/hybridgroup/gobot) | 9510 | 1058 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-20T12:00:21*
+*Update Date: 2026-12-20T16:00:21*
