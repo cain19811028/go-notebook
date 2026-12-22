@@ -3,9 +3,9 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89773 | 8866 | 2026-12-19 04:18:28 |
-| [echo](https://github.com/labstack/echo) | 32925 | 2482 | 2026-12-20 16:50:07 |
-| [kit](https://github.com/go-kit/kit) | 27384 | 2427 | 2024-03-13 13:42:15 |
+| [gin](https://github.com/gin-gonic/gin) | 89773 | 8867 | 2026-12-19 04:18:28 |
+| [echo](https://github.com/labstack/echo) | 32925 | 2483 | 2026-12-20 16:50:07 |
+| [kit](https://github.com/go-kit/kit) | 27383 | 2427 | 2024-03-13 13:42:15 |
 | [iris](https://github.com/kataras/iris) | 25543 | 2423 | 2026-12-19 09:57:20 |
 | [revel](https://github.com/revel/revel) | 13205 | 1345 | 2022-04-12 20:53:30 |
 | [martini](https://github.com/go-martini/martini) | 11592 | 1083 | 2017-01-21 21:58:54 |
@@ -28,4 +28,4 @@
 | ------------ | ----- | ----- | ----------- |
 | [gobot](https://github.com/hybridgroup/gobot) | 9511 | 1058 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-21T20:00:21*
+*Update Date: 2026-12-22T00:00:21*
