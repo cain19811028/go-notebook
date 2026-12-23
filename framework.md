@@ -3,12 +3,12 @@
 ## Web Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [gin](https://github.com/gin-gonic/gin) | 89819 | 8888 | 2026-12-19 04:18:28 |
-| [echo](https://github.com/labstack/echo) | 32925 | 2488 | 2026-12-20 16:50:07 |
+| [gin](https://github.com/gin-gonic/gin) | 89824 | 8889 | 2026-12-19 04:18:28 |
+| [echo](https://github.com/labstack/echo) | 32925 | 2489 | 2026-12-20 16:50:07 |
 | [kit](https://github.com/go-kit/kit) | 27382 | 2425 | 2024-03-13 13:42:15 |
-| [iris](https://github.com/kataras/iris) | 25542 | 2423 | 2026-12-19 09:57:20 |
-| [revel](https://github.com/revel/revel) | 13205 | 1345 | 2022-04-12 20:53:30 |
-| [martini](https://github.com/go-martini/martini) | 11593 | 1083 | 2017-01-21 21:58:54 |
+| [iris](https://github.com/kataras/iris) | 25541 | 2423 | 2026-12-19 09:57:20 |
+| [revel](https://github.com/revel/revel) | 13204 | 1345 | 2022-04-12 20:53:30 |
+| [martini](https://github.com/go-martini/martini) | 11590 | 1083 | 2017-01-21 21:58:54 |
 | [beego](https://github.com/astaxie/beego) | 741 | 177 | 2020-12-13 11:36:23 |
 
 ## ORM Framework
@@ -19,7 +19,7 @@
 ## Testing Framework
 | Project Name | Stars | Forks | Last Commit |
 | ------------ | ----- | ----- | ----------- |
-| [ginkgo](https://github.com/onsi/ginkgo) | 9097 | 715 | 2026-12-22 17:16:14 |
+| [ginkgo](https://github.com/onsi/ginkgo) | 9096 | 715 | 2026-12-23 13:49:43 |
 | [goconvey](https://github.com/smartystreets/goconvey) | 8391 | 556 | 2024-03-06 06:24:57 |
 | [goblin](https://github.com/franela/goblin) | 883 | 73 | 2021-10-03 14:34:22 |
 
@@ -28,4 +28,4 @@
 | ------------ | ----- | ----- | ----------- |
 | [gobot](https://github.com/hybridgroup/gobot) | 9511 | 1058 | 2025-10-18 17:21:03 |
 
-*Update Date: 2026-12-23T12:00:20*
+*Update Date: 2026-12-23T16:00:21*
